@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Five client headers on every Finix API request, GET requests included: `X-Finix-App-Version`, `X-Finix-Referrer-Source-Version`, `X-Finix-Client-Platform` (`ios`), `X-Finix-OS-Version` and `X-Finix-Device-Model`. The SDK never sends a header with an empty value. In a Finix app, both version headers carry the app version
+- `FinixError` with code `MidResolutionFailed` carries the `logref` of the failed merchants lookup
+- `FinixError` with code `InvalidCurrencyCode` from the transfer lookup carries the `logref` of the response
+
 ## [1.31.4] - 2026-11-09
 
 ### Changed
