@@ -13,6 +13,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `FinixError` with code `MidResolutionFailed` carries the `logref` of the failed merchants lookup
 - `FinixError` with code `InvalidCurrencyCode` from the transfer lookup carries the `logref` of the response
 
+### Changed
+
+- The `[HTTP] RESPONSE` log carries the `logref` in its message, for example `[HTTP] RESPONSE: 200 /transfers/TR123 [logref: 8f1c2e7a-…]`
+- The logs of a failed request (`response statusCode = …` and `Signature upload failed with status code: …`) carry the request path and the `logref` in their message
+
+### Fixed
+
+- `FinixError.logref` and the `logref` log attribute held the ID twice (`<id>, <id>`) for responses that carry the `x-request-id` header twice. They now hold it once
+
 ## [1.31.4] - 2026-11-09
 
 ### Changed
