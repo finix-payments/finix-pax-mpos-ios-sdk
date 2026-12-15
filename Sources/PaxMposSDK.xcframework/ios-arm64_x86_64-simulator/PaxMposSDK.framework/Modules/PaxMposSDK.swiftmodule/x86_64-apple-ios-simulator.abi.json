@@ -20061,49 +20061,49 @@
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Internal\/DebugLogger.swift",
       "kind": "StringLiteral",
-      "offset": 2572,
+      "offset": 2944,
       "length": 26,
       "value": "\"PaxMposSDKDatadogAdapter\""
     },
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Internal\/DebugLogger.swift",
       "kind": "IntegerLiteral",
-      "offset": 4349,
+      "offset": 4745,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Internal\/DebugLogger.swift",
       "kind": "IntegerLiteral",
-      "offset": 4354,
+      "offset": 4750,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Internal\/DebugLogger.swift",
       "kind": "IntegerLiteral",
-      "offset": 4403,
+      "offset": 4799,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Internal\/DebugLogger.swift",
       "kind": "IntegerLiteral",
-      "offset": 4408,
+      "offset": 4804,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Internal\/DebugLogger.swift",
       "kind": "IntegerLiteral",
-      "offset": 4460,
+      "offset": 4856,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Internal\/DebugLogger.swift",
       "kind": "IntegerLiteral",
-      "offset": 4465,
+      "offset": 4861,
       "length": 1,
       "value": "2"
     },
@@ -20943,16 +20943,23 @@
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Internal\/MidResolver.swift",
       "kind": "StringLiteral",
-      "offset": 1539,
+      "offset": 2414,
       "length": 34,
       "value": "\"com.finix.PaxMposSDK.MidResolver\""
     },
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Internal\/MidResolver.swift",
       "kind": "Array",
-      "offset": 1745,
+      "offset": 2620,
       "length": 2,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Internal\/MidResolver.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2666,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Internal\/PaxManager.swift",
@@ -21195,28 +21202,28 @@
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Model\/FinixAPI.swift",
       "kind": "StringLiteral",
-      "offset": 1111,
+      "offset": 1208,
       "length": 15,
       "value": "\"merchant_name\""
     },
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Model\/FinixAPI.swift",
       "kind": "StringLiteral",
-      "offset": 1184,
+      "offset": 1281,
       "length": 19,
       "value": "\"processor_details\""
     },
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Model\/FinixAPI.swift",
       "kind": "StringLiteral",
-      "offset": 1570,
+      "offset": 1696,
       "length": 13,
       "value": "\"terminal_id\""
     },
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Model\/FinixAPI.swift",
       "kind": "StringLiteral",
-      "offset": 1614,
+      "offset": 1740,
       "length": 19,
       "value": "\"terminal_batch_id\""
     },
@@ -21804,14 +21811,14 @@
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Public\/FinixClient.swift",
       "kind": "BooleanLiteral",
-      "offset": 14833,
+      "offset": 15249,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/pax-mpos-ios-sdk\/pax-mpos-ios-sdk\/PaxMposSDK\/Public\/FinixClient.swift",
       "kind": "BooleanLiteral",
-      "offset": 15612,
+      "offset": 16028,
       "length": 4,
       "value": "true"
     },
