@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.31.5] - 2026-12-15
+
 ### Added
 
 - Five client headers on every Finix API request, GET requests included: `X-Finix-App-Version`, `X-Finix-Referrer-Source-Version`, `X-Finix-Client-Platform` (`ios`), `X-Finix-OS-Version` and `X-Finix-Device-Model`. The SDK never sends a header with an empty value. In a Finix app, both version headers carry the app version
@@ -17,6 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - The `[HTTP] RESPONSE` log carries the `logref` in its message, for example `[HTTP] RESPONSE: 200 /transfers/TR123 [logref: 8f1c2e7a-…]`
 - The logs of a failed request (`response statusCode = …` and `Signature upload failed with status code: …`) carry the request path and the `logref` in their message
+- The SDK logs `finix_application_id` on every log and in the Datadog user info. The ID comes from the merchants response. No public API change
 
 ### Fixed
 
